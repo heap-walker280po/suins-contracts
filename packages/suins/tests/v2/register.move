@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 #[test_only]
-module suins::register {
+module suins::register_sample {
     use std::string::{Self, String};
     use sui::coin::{Self, Coin};
     use sui::tx_context::TxContext;
